@@ -1,0 +1,34 @@
+{
+  "model_path": "/Users/hanbosong/GitHub/Basic-PiNN-Model-For-Three-Layered-Collision/one-layer-workflow/pinn_model.pth",
+  "mesh": {
+    "ne_x": 16,
+    "ne_y": 16,
+    "ne_z": 8
+  },
+  "fem_seconds_mean": 0.47359655000000006,
+  "fem_seconds_worst": 0.659955,
+  "fem_repeats_measured": 200,
+  "estimated_fem_seconds_for_1e6_configs": 473596.55000000005,
+  "pinn_eval_seconds_mean": 0.0025148899999999997,
+  "pinn_eval_seconds_worst": 0.009862,
+  "estimated_pinn_inference_seconds_for_1e6_configs": 2514.89,
+  "mean_per_case_speedup": 200.4621045595987,
+  "one_time_training_cost": {
+    "note": "No one-time training timing artifact found for this checkpoint."
+  },
+  "estimated_pinn_total_seconds_for_1e6_configs_including_training_if_known": 2514.89,
+  "per_case_evaluation_cost_note": "PINN evaluation time excludes one-time training; FEM time is per solved case.",
+  "sparse_vs_fuller_supervision": {
+    "supervision_cases": 9,
+    "mesh_nodes_per_case": 10571,
+    "supervision_mesh": {
+      "ne_x": 30,
+      "ne_y": 30,
+      "ne_z": 10
+    },
+    "sparse_supervision_points": 9000,
+    "fuller_supervision_points_same_mesh": 95139,
+    "sparse_fraction_of_fuller_same_mesh": 0.09459842966606755,
+    "default_checkpoint_uses_fem_supervision": false
+  }
+}

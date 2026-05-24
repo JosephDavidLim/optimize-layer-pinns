@@ -1,0 +1,6 @@
+.DS_Store
+.cache/
+.mplconfig/
+.pycache/
+__pycache__/
+*.pyc

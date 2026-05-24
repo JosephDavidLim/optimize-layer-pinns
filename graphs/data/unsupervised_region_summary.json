@@ -1,0 +1,127 @@
+{
+  "model_path": "graphs/data/ablation_runs/full_framework/pinn_model.pth",
+  "mesh": {
+    "ne_x": 10,
+    "ne_y": 10,
+    "ne_z": 6
+  },
+  "notes": [
+    "Parameter regions are labeled by whether the case lies on DATA_E_VALUES x DATA_T*_VALUES.",
+    "Sparse supervision focus labels mark top-surface and interface planes emphasized by the supervision sampler.",
+    "Interior and bottom labels are not directly targeted by sparse FEM supervision."
+  ],
+  "rows": [
+    {
+      "case_id": "supervised_param_extreme",
+      "parameter_region": "supervised_parameter_grid",
+      "spatial_region": "bottom_unsupervised_spatial",
+      "e1": "1",
+      "e2": "10",
+      "e3": "10",
+      "t1": "0.1",
+      "t2": "0.02",
+      "t3": "0.02",
+      "mae_pct": "6.317621",
+      "max_pct": "40.805732",
+      "n_points": "121"
+    },
+    {
+      "case_id": "supervised_param_extreme",
+      "parameter_region": "supervised_parameter_grid",
+      "spatial_region": "interior_unsupervised_spatial",
+      "e1": "1",
+      "e2": "10",
+      "e3": "10",
+      "t1": "0.1",
+      "t2": "0.02",
+      "t3": "0.02",
+      "mae_pct": "4.249530",
+      "max_pct": "42.464881",
+      "n_points": "363"
+    },
+    {
+      "case_id": "supervised_param_extreme",
+      "parameter_region": "supervised_parameter_grid",
+      "spatial_region": "interface_sparse_focus",
+      "e1": "1",
+      "e2": "10",
+      "e3": "10",
+      "t1": "0.1",
+      "t2": "0.02",
+      "t3": "0.02",
+      "mae_pct": "2.767572",
+      "max_pct": "44.060389",
+      "n_points": "242"
+    },
+    {
+      "case_id": "supervised_param_extreme",
+      "parameter_region": "supervised_parameter_grid",
+      "spatial_region": "top_surface_sparse_focus",
+      "e1": "1",
+      "e2": "10",
+      "e3": "10",
+      "t1": "0.1",
+      "t2": "0.02",
+      "t3": "0.02",
+      "mae_pct": "3.702405",
+      "max_pct": "43.577846",
+      "n_points": "121"
+    },
+    {
+      "case_id": "random_interior_000",
+      "parameter_region": "unsupervised_random_parameter",
+      "spatial_region": "bottom_unsupervised_spatial",
+      "e1": "7.4620459",
+      "e2": "5.4694568",
+      "e3": "9.2977577",
+      "t1": "0.054781324",
+      "t2": "0.031180696",
+      "t3": "0.028459079",
+      "mae_pct": "4.038950",
+      "max_pct": "21.438260",
+      "n_points": "121"
+    },
+    {
+      "case_id": "random_interior_000",
+      "parameter_region": "unsupervised_random_parameter",
+      "spatial_region": "interior_unsupervised_spatial",
+      "e1": "7.4620459",
+      "e2": "5.4694568",
+      "e3": "9.2977577",
+      "t1": "0.054781324",
+      "t2": "0.031180696",
+      "t3": "0.028459079",
+      "mae_pct": "2.464641",
+      "max_pct": "20.224290",
+      "n_points": "363"
+    },
+    {
+      "case_id": "random_interior_000",
+      "parameter_region": "unsupervised_random_parameter",
+      "spatial_region": "interface_sparse_focus",
+      "e1": "7.4620459",
+      "e2": "5.4694568",
+      "e3": "9.2977577",
+      "t1": "0.054781324",
+      "t2": "0.031180696",
+      "t3": "0.028459079",
+      "mae_pct": "2.233881",
+      "max_pct": "19.442038",
+      "n_points": "242"
+    },
+    {
+      "case_id": "random_interior_000",
+      "parameter_region": "unsupervised_random_parameter",
+      "spatial_region": "top_surface_sparse_focus",
+      "e1": "7.4620459",
+      "e2": "5.4694568",
+      "e3": "9.2977577",
+      "t1": "0.054781324",
+      "t2": "0.031180696",
+      "t3": "0.028459079",
+      "mae_pct": "3.742913",
+      "max_pct": "18.427391",
+      "n_points": "121"
+    }
+  ]
+}
